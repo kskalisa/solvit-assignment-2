@@ -1,0 +1,14 @@
+{
+    "name": "assignment",
+    "version": "1.0.0",
+    "description": "Solvit React js - Assignment No:2",
+    "type": "module",
+    "scripts": {
+        "start" : "node calculator.js",
+        "app" : "node ./app.js",
+        "display" : "node display.js"
+ 
+       
+    }
+
+}
